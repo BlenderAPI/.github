@@ -1,6 +1,6 @@
 # BlenderAPI
 
-Remote GPU Cycles rendering over Streamable HTTP MCP, headless scene preflight tools, and zero-dependency TypeScript graphics math. Built at [Arcmira](https://arcmira.com).
+Remote GPU Cycles rendering over Streamable HTTP MCP, headless scene preflight tools, and zero-dependency TypeScript graphics math.
 
 **[blenderapi.com](https://blenderapi.com)** · **[Render Glossary (50 Interactive Labs)](https://blenderapi.com/render-glossary)** · **[MCP Setup](https://blenderapi.com/mcp)** · **[Benchmarks](https://blenderapi.com/benchmarks)**
 
@@ -21,4 +21,4 @@ Every algorithm in `render-labs` pairs with a live visual lab and technical refe
 
 ---
 
-Copyright (c) 2026 [Arcmira Inc.](https://arcmira.com) ([BlenderAPI](https://blenderapi.com)).
+[BlenderAPI](https://blenderapi.com) Copyright (c) 2026 [Arcmira Inc.](https://arcmira.com) 
